@@ -2,12 +2,12 @@
 
 **[upgrade](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/upgrade.txt)**
 
-**seed**
+**[seed](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/seed.txt)**
 
-**migrate**
+**[migrate](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/migrate.txt)**
 
-**welcome**
+**[welcome](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/welcome.txt)**
 
-**deploy**
+**[deploy](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/deploy.txt)**
 
-**complete**
+**[complete](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/complete.txt)**
