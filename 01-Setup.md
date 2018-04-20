@@ -4,6 +4,10 @@
 * Add **2mantools** to the _Tools_ menu of _Visual Studio_
   * Open _Tools_ > _External Tools_
   * Click _Add_
-  * Enter the fields of the tool description
+  * Fill the form fields
     * Title: _2mantools_
-    * Command: (Path to the folder with _2mantools.exe_)
+    * Command: (Path to _2mantools.exe_)
+    * Arguments: _-a upgrade_
+    * Initial directory: _$(ProjectDir)_
+  * Check _Use Output window_
+  * Click _Apply_ and _OK_
