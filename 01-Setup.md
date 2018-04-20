@@ -7,7 +7,11 @@
   * Fill the form fields
     * Title: _2mantools_
     * Command: (Path to _2mantools.exe_)
-    * Arguments: _-a upgrade_
+    * Arguments: _-a <template>_
     * Initial directory: _$(ProjectDir)_
   * Check _Use Output window_
   * Click _Apply_ and _OK_
+
+<template> is the name of the file in the same folder where _2mantools.exe_ is located.
+It contains the script which run installation procedures and modifies the web app files.
+Available templates are described in [Templates](./03-Templates) section.
