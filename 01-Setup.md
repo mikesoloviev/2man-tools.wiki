@@ -13,6 +13,6 @@
   * Check _Use Output window_
   * Click _Apply_ and _OK_
 
-**template** is the name of the file in the same folder where _2mantools.exe_ is located.
+**template** is the name of the file (extension _.sut_) in the same folder where _2mantools.exe_ is located.
 It contains the script which runs the installation procedures and modifies the web app files.
 The available templates are described in [Templates](./03-Templates) section.
