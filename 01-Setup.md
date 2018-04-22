@@ -1,6 +1,7 @@
 # Setup
 
 * Download and build the [2mantools](https://github.com/mikesoloviev/2man-tools) console application
+* Ensure that the paths to the needed database shells are up to date by checking [settings](./07-Settings)
 * Add **2mantools** to the _Tools_ menu of _Visual Studio_
   * Open _Tools_ > _External Tools_
   * Click _Add_
