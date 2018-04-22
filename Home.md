@@ -2,11 +2,12 @@
 
 **Tools to automate web development for a 2MAN Stack project**
 
-Current implementation: a Windows console application 
-to be added as an external tool to the Visual Studio.
-It applies templates containing scripts which run 
-the installation procedures and create or modify 
-the web app files. 
+Current implementation: a Windows console application.
+ 
+**2MAN Tools** can be added as an external tool to the Visual Studio.
+Upon execution it applies templates containing scripts running
+the installation procedures and creating or modifying the web app files. 
+
 The templates are defined in [Smilup](./05-Smilup) language.
 
 The [current set of templates](./03-Templates) helps to create 
