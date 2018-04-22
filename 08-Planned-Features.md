@@ -16,9 +16,9 @@ See:
 
 Purpose: to enable cross-database platforms programming.
 
-The SQL will be written in ANSI SQL and then transformed to the SQL syntax of the target database platform.
+The SQL can be written in ANSI SQL and then transformed to the SQL syntax of the target database platform.
 
-Some derivation from ANSI is possible, for example, **IDENTITY** will be used instead of **GENERATED ALWAYS AS IDENTITY**.
+Some derivation from ANSI is possible, for example, _IDENTITY_ is used instead of _GENERATED ALWAYS AS IDENTITY_.
 
 **Transformation examples**
 
