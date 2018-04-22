@@ -20,7 +20,7 @@ The SQL will be written in ANSI SQL and then transformed to the SQL syntax of th
 
 Some derivation from ANSI is possible, for example, **IDENTITY** will be used instead of **GENERATED ALWAYS AS IDENTITY**.
 
-Transformation examples
+**Transformation examples**
 
 | ANSI           | MySQL          | MS SQL         |   
 | -------------- | -------------- | -------------- |
