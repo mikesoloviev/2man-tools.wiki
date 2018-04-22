@@ -22,7 +22,7 @@ Some derivation from ANSI is possible, for example, _IDENTITY_ is used instead o
 
 **Transformation examples**
 
-| ANSI           | MySQL          | MS SQL         |   
-| -------------- | -------------- | -------------- |
-| "              | `              | "              |
-| IDENTITY       | AUTO_INCREMENT | IDENTITY       |
+| ANSI           | MySQL          | MS SQL         | SQLite         | Oracle         |  
+| -------------- | -------------- | -------------- | -------------- | -------------- |
+| "              | `              | "              | "              | "              |
+| IDENTITY       | AUTO_INCREMENT | IDENTITY       | AUTOINCREMENT  | GENERATED ALWAYS AS IDENTITY |
