@@ -2,7 +2,7 @@
 
 ### MS SQL Shell Support
 
-Purpose: to enable MS SQL support.
+Purpose: to enable MS SQL support via the SQL migration scripts.
 
 Example:
 
