@@ -14,7 +14,7 @@ See:
 
 ### ANSI SQL
 
-Purpose: to enable cross-database platforms programming.
+Purpose: to enable cross-database platform programming.
 
 The SQL can be written in ANSI SQL and then transformed to the SQL syntax of the target database platform.
 
