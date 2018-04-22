@@ -14,5 +14,6 @@
   * Click _Apply_ and _OK_
 
 **template** is the name of the file (extension _.sut_) in the same folder where _2mantools.exe_ is located.
-It contains the script which runs the installation procedures and modifies the web app files.
+It contains the script which runs the installation procedures and modifies the web app files. 
 The available templates are described in [Templates](./03-Templates) section.
+You can also create your own templates -- see [Customization](./04-Customization) section
