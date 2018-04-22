@@ -2,7 +2,7 @@
 
 **[upgrade](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/upgrade.txt)**
 
-Adds the Angular Materials and MySQL libraries to the project.
+Adds the Angular Material and MySQL libraries to the project.
 
 **[seed](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/seed.txt)**
 
