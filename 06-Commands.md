@@ -37,6 +37,11 @@ Deletes a folder with contained folders and files.
 
 **delete-file**
 
+Deletes a file.
+```
+(: delete-file | $app-folder/home | home.component.html :)
+```
+
 **edit-create**
 
 **edit-append**
