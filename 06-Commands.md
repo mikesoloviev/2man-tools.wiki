@@ -2,6 +2,11 @@
 
 **apply**
 
+Applies a template from the current template.
+```
+(: apply | upgrade :)
+```
+
 **print**
 
 **run**
