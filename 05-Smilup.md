@@ -27,3 +27,12 @@ the properties from the [settings](./07-Settings) file.
 
 Any property can be included into the template by
 prefixing it with **$**.
+
+For example, if the `user-dev` is defined in settings like this:
+```
+user-dev = root
+```
+then it can be included into _Smilup_ template like this:
+```
+(: print | Info | The DB user is: $user-dev :)
+```
