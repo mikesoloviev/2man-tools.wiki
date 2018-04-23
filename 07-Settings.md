@@ -1,9 +1,16 @@
 # Settings
 
-**Settings file location**
+The **2MAN Tools** application settings are located in the 
+[settings.ini](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/settings.ini)
+file in the application directory
 
-_settings.ini_ in the application directory.
+The settings from the execution [context](./05-Smilup#context) 
+for a _Smilup_ template.
 
-**Path to MySQL Shell on Windows**
+### Predefined Settings
 
-`mysqlsh-path-windows=C:/Program Files/MySQL/MySQL Shell 1.0/bin`
+HOME
+
+NAME
+
+BASE
