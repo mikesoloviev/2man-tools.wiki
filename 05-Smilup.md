@@ -19,3 +19,8 @@ text
 `(:)` is the end-of-text tag. It is needed only for the commands
 which manipulate text. Everything between the _Smilup_ command
 and this tag is treated as text to be created, appended, or inserted.
+
+**Context**
+
+The context for execution of a _Smilup_ template is 
+the properties from the settings file.
