@@ -4,17 +4,22 @@
 
 * Install and reference MS SQL EF
 
-> `dotnet add package Microsoft.EntityFrameworkCore.SqlServer`
-
-> `ef dbcontext scaffold ...  Microsoft.EntityFrameworkCore.SqlServer ...`
+```
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer
+ef dbcontext scaffold ...  Microsoft.EntityFrameworkCore.SqlServer ...
+```
 
 * In Startup.ConfigureServices use options.UseSqlServer
 
-> `services.AddDbContext<DataStore>(options => options.UseSqlServer(Configuration.GetConnectionString("DataStore")));`
+```
+services.AddDbContext<DataStore>(options => options.UseSqlServer(Configuration.GetConnectionString("DataStore")));
+```
 
 * Use MS SQL Shell
 
-> `sqlcmd -S localhost -U root -P mapleace -i migrate.sql`
+```
+sqlcmd -S localhost -U root -P mapleace -i migrate.sql
+```
 
 See: 
 * [sqlcmd Utility](https://docs.microsoft.com/en-us/sql/tools/sqlcmd-utility?view=sql-server-2017)
