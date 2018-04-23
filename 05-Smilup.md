@@ -4,7 +4,7 @@
 the execution of OS shell commands and the command-line editing 
 of source files in HTML, CSS, C#, TypeScript, and SQL.
 
-**Example of a _Smilup_ element**
+### Example of a _Smilup_ element
 
 ```
 (: edit-append | folder | file :)
@@ -20,7 +20,7 @@ text
 which manipulate text. Everything between the _Smilup_ command
 and this tag is treated as text to be created, appended, or inserted.
 
-**Context**
+### Context
 
 The context for execution of a _Smilup_ template is 
 the properties from the [settings](./07-Settings) file.
@@ -28,7 +28,7 @@ the properties from the [settings](./07-Settings) file.
 Any property can be included into the template by
 prefixing it with **$**.
 
-For example, if the `user-dev` is defined in settings like this:
+For example, if the _user-dev_ is defined in settings like this:
 ```
 user-dev = root
 ```
