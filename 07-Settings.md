@@ -9,8 +9,8 @@ for a _Smilup_ template.
 
 ### Predefined Settings
 
-HOME
+**HOME**: The project folder.
 
-NAME
+**NAME**: The project name -- currently the last part of the project folder path.
 
-BASE
+**BASE**: The database name -- currently the project name in lower case.
