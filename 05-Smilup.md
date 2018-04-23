@@ -26,7 +26,7 @@ The context for execution of a _Smilup_ template is
 the properties from the [settings](./07-Settings) file.
 
 Any property can be included into the template by
-prefixing it with **$**.
+prefixing it with _$_.
 
 For example, if the _user-dev_ is defined in settings like this:
 ```
