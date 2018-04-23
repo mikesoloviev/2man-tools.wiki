@@ -1,10 +1,18 @@
 # Planned Features
 
-### MS SQL Shell Support
+### MS SQL Support
 
-Purpose: to enable MS SQL support via the SQL migration scripts.
+* Install and reference MS SQL EF
 
-Example:
+`dotnet add package Microsoft.EntityFrameworkCore.SqlServer`
+
+`ef dbcontext scaffold ...  Microsoft.EntityFrameworkCore.SqlServer ...`
+
+* In Startup.ConfigureServices use options.UseSqlServer
+
+`services.AddDbContext<DataStore>(options => options.UseSqlServer(Configuration.GetConnectionString("DataStore")));`
+
+* Use MS SQL Shell
 
 `sqlcmd -S localhost -U root -P mapleace -i migrate.sql`
 
