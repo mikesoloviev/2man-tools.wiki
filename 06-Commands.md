@@ -26,6 +26,10 @@
 
 **edit-delete**
 
+**test-exist-file**
+
+**test-defined**
+
 **guard-next**
 
 **guard-rest**
