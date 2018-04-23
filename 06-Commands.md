@@ -9,11 +9,31 @@ Applies a template from the current template.
 
 **print**
 
+Outputs a message to the standard output.
+```
+(: print | Info | Migrating - Scaffolding Database :)
+```
+
 **run**
+
+Executes an external command via OS shell.
+```
+(: run | $project-folder | dotnet | add package Microsoft.EntityFrameworkCore.Tools :)
+```
 
 **create-folder**
 
+Creates a folder (ignored if the folder exists).
+```
+(: create-folder | $project-folder | Models :)
+```
+
 **delete-folder**
+
+Deletes a folder with contained folders and files.
+```
+(: delete-folder | $app-folder | home :)
+```
 
 **delete-file**
 
