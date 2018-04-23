@@ -5,7 +5,6 @@
 * Install and reference MS SQL EF
 
 > `dotnet add package Microsoft.EntityFrameworkCore.SqlServer`
-
 > `ef dbcontext scaffold ...  Microsoft.EntityFrameworkCore.SqlServer ...`
 
 * In Startup.ConfigureServices use options.UseSqlServer
