@@ -6,6 +6,8 @@ of source files in HTML, CSS, C#, TypeScript, and SQL.
 
 **Example of a Smilup element**
 
-`(: edit-append | folder | file :)
+```
+(: edit-append | folder | file :)
 text
-(:)`
+(:)
+```
