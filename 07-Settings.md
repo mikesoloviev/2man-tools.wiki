@@ -17,7 +17,7 @@ for a _Smilup_ template.
 
 To include a predefined setting into a property prefix it with $ (see example below).
 
-### Setting Example
+### Settings Example
 
 ```
 project-name = $NAME
