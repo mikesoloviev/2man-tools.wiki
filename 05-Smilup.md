@@ -15,3 +15,7 @@ text
 `(:` and `:)` are the open and close tags of a _Smilup_ command.
 
 `|` is the separator of the command's fields.
+
+`(:)` is the end-of-text tag. It is needed only for the commands
+which manipulate text. Everything between the _Smilup_ command
+and this tag is treated as text to be created, appended, or inserted.
