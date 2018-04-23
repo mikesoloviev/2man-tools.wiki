@@ -23,4 +23,7 @@ and this tag is treated as text to be created, appended, or inserted.
 **Context**
 
 The context for execution of a _Smilup_ template is 
-the properties from the settings file.
+the properties from the [settings](./07-Settings) file.
+
+Any property can be included into the template by
+prefixing it with **$**.
