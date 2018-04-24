@@ -3,7 +3,7 @@
 ### Modules
 
 The templates are grouped into modules, which are subfolders of the template folder.
-The template belonging to the currently active module are executed.
+The templates belonging to the currently active module are executed.
 The currently active module is defined in [settings](./07-Settings) like this:
 ```
 module = basicmysql 
