@@ -1,6 +1,8 @@
 # Planned Features
 
-### MS SQL Support
+### Module _basicmssql_
+
+Purpose: MS SQL support.
 
 * Install and reference MS SQL EF
 
