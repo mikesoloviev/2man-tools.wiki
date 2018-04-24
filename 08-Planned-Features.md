@@ -46,6 +46,6 @@ to the SQL syntax of the target database platform.
 | CREATE DATABASE | CREATE DATABASE | CREATE DATABASE | N/A             | CREATE SCHEMA   |
 | USE             | USE             | USE             | N/A             | SET SCHEMA      |
 
-**Uniform syntax**
+**Uniform syntax -- no transformation needed**
 
 CREATE TABLE, PRIMARY KEY, VARCHAR(size)
