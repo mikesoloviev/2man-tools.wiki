@@ -11,7 +11,7 @@ module = basicmysql
 
 ### Templates from _basicmysql_ module
 
-**[upgrade](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/basicmysql/upgrade.txt)**
+**[upgrade](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/basicmysql/upgrade.sut)**
 
 Adds the Angular Material and MySQL libraries to the project.
 
