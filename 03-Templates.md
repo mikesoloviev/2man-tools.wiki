@@ -1,5 +1,16 @@
 # Templates
 
+### Modules
+
+The templates are grouped into modules, which are subfolders of the template folder.
+The template belonging to the currently active module are executed.
+The currently active module is defined in [settings](./07-Settings) like this:
+```
+module = basicmysql 
+```
+
+### Templates from _basicmysql_ module
+
 **[upgrade](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/basicmysql/upgrade.txt)**
 
 Adds the Angular Material and MySQL libraries to the project.
