@@ -20,6 +20,7 @@ To include a predefined setting into a property prefix it with $ (see example be
 ### Settings Example
 
 ```
+module = basicmysql
 project-name = $NAME
 database-name = $BASE
 
