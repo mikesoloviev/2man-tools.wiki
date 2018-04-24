@@ -48,4 +48,4 @@ to the SQL syntax of the target database platform.
 
 **Uniform syntax**
 
-CREATE TABLE, PRIMARY KEY
+CREATE TABLE, PRIMARY KEY, VARCHAR(size)
