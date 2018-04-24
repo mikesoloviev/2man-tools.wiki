@@ -156,12 +156,12 @@ Tests if the setting key is defined (the setting key must not be prefixed with $
 Tests if the setting value of this key is equal to value 
 (the setting name key not be prefixed with $ in this case).
 ```
-(: test-value| ansi-sql | true :)
+(: test-value | ansi-sql | true :)
 ```
 
 ***
 
-(: **guard**| message-type | message :)
+(: **guard** | message-type | message :)
 
 Should follow a _test_ command. 
 If the test fails the message is output and the template execution skipped between the _guard_ and next _unguard_ command.
