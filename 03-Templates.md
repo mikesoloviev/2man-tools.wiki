@@ -11,26 +11,26 @@ module = basicmysql
 
 ### Templates from _basicmysql_ module
 
-**[upgrade](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/basicmysql/upgrade.txt)**
+**[upgrade](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/basicmysql/upgrade.txt)**
 
 Adds the Angular Material and MySQL libraries to the project.
 
-**[seed](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/basicmysql/seed.txt)**
+**[seed](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/basicmysql/seed.txt)**
 
 Creates the database service and an example of seed SQL script file.
 
-**[migrate](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/basicmysql/migrate.txt)**
+**[migrate](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/basicmysql/migrate.txt)**
 
 Runs the SQL migration script on the development database and maps the database tables to the Entity Framework classes.
 
-**[welcome](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/basicmysql/welcome.txt)**
+**[welcome](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/basicmysql/welcome.txt)**
 
 Creates an example of minimalistic web app: the home page, the web site navigation component, and few other elements to simplify the client-server interaction.
 
-**[deploy](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/basicmysql/deploy.txt)**
+**[deploy](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/basicmysql/deploy.txt)**
 
 Runs the SQL migration script on the production database.
 
-**[complete](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/basicmysql/complete.txt)**
+**[complete](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/basicmysql/complete.txt)**
 
 Runs the following templates in sequence: _upgrade_, _seed_, _migrate_, _example_.
