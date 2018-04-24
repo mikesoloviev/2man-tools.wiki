@@ -42,3 +42,7 @@ Some derivation from ANSI is possible, for example, _IDENTITY_ is used instead o
 | "               | `               | "               | "               | "               |
 | IDENTITY        | AUTO_INCREMENT  | IDENTITY        | AUTOINCREMENT   | GENERATED ALWAYS AS IDENTITY |
 | CREATE DATABASE | CREATE DATABASE | CREATE DATABASE | N/A             | CREATE SCHEMA   |
+
+** Uniform syntax **
+
+CREATE TABLE, PRIMARY KEY
