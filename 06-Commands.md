@@ -1,11 +1,15 @@
 # Commands
 
-**apply**
+***
 
-Applies a template from the current template.
+(: **apply** | module | template :)
+
+Applies a template from within the current template.
 ```
-(: apply | upgrade :)
+(: apply | this | upgrade :)
 ```
+
+***
 
 **print**
 
