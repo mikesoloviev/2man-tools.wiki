@@ -142,11 +142,21 @@ Tests if the file exists.
 
 ***
 
-(: **test-defined** | setting :)
+(: **test-defined** | setting-key :)
 
-Tests if the setting is defined (the setting name must not be prefixed with $ in this case).
+Tests if the setting key is defined (the setting key must not be prefixed with $ in this case).
 ```
 (: test-defined | user-dev :)
+```
+
+***
+
+(: **test-value** | setting-key | value :)
+
+Tests if the setting value of this key is equal to value 
+(the setting name key not be prefixed with $ in this case).
+```
+(: test-value| ansi-sql | true :)
 ```
 
 ***
@@ -154,11 +164,15 @@ Tests if the setting is defined (the setting name must not be prefixed with $ in
 (: **guard**| message-type | message :)
 
 Should follow a _test_ command. 
-If the test fails the message is output and the template execution skipped between the guard and next unguard command.
+If the test fails the message is output and the template execution skipped between the _guard_ and next _unguard_ command.
+The message-type and message are optional.
 ```
 (: guard | Warning | The migration file migrate.sql not found :)
 ```
-
+or
+```
+(: guard :)
+```
 ***
 
 (: **unguard** :)
