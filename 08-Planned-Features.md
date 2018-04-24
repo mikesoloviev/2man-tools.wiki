@@ -58,7 +58,7 @@ is a subset of MS SQL.
 
 | Cross-SQL       | MS SQL          | MySQL           | SQLite          | Oracle          |  
 | --------------- | --------------- | --------------- | --------------- | --------------- |
-| " (quoted id)   | "               | `               | "               | "               |
+| " (id quote)    | "               | `               | "               | "               |
 | IDENTITY        | IDENTITY        | AUTO_INCREMENT  | AUTOINCREMENT   | GENERATED ALWAYS AS IDENTITY |
 | CREATE DATABASE | CREATE DATABASE | CREATE DATABASE | N/A             | CREATE SCHEMA   |
 | USE             | USE             | USE             | N/A             | SET SCHEMA      |
