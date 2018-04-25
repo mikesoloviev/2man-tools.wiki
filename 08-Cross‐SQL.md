@@ -47,7 +47,7 @@ related Microsoft software development tools.
 
 **Structure**
 
-CREATE TABLE, PRIMARY KEY
+CREATE TABLE, PRIMARY KEY, UNIQUE
 
 **Data types**
 
