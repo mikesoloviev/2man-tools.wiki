@@ -135,7 +135,7 @@ Deletes a fragment of a file.
 
 (: **transform-sql** | target-type | folder | source-file | target-file :)
 
-Transforms the source file written in [Cross-SQL](./08-Cross%u2010SQL) into a target file in target type SQL.
+Transforms the source file written in [Cross-SQL](./08-Cross‐SQL) into a target file in target type SQL.
 Currently only 2 target types are supported: _mssql_ and _mysql_.
 ```
 (: transform-sql | mysql | $project-folder | migrate.sql | temporary.sql :)
