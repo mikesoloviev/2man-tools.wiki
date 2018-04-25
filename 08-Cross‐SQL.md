@@ -36,4 +36,10 @@ related Microsoft software development tools.
 
 ### Cross-SQL statements and declarations supported on all platforms
 
-CREATE TABLE, PRIMARY KEY, VARCHAR(size)
+**Structure**
+
+CREATE TABLE, PRIMARY KEY
+
+**Data types**
+
+VARCHAR(size)
