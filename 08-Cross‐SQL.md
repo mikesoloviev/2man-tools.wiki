@@ -47,7 +47,7 @@ related Microsoft software development tools.
 
 **Structure**
 
-CREATE TABLE, PRIMARY KEY, UNIQUE
+CREATE TABLE, PRIMARY KEY, UNIQUE, FOREIGN KEY ("column") REFERENCES "table"("column")
 
 **Data types**
 
