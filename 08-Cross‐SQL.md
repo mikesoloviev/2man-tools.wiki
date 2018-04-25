@@ -1,6 +1,19 @@
 # Cross-SQL
 
-Purpose: to enable cross-database platform programming 
+The purpose of **Cross-SQL** to enable cross-database platform programming, 
+when the SQL code can be written using the uniform syntax and then transformed 
+to the SQL syntax of the target database platform.
+
+Then a database shell can be executed to run the SQL script on a target database.
+This enables the database programming without need to learn how to use the
+database management software. Also it simplifies complex database modifications
+and data migrations in the middle of the development process.
+
+In short -- it gives the ability to 'Database-First' Entity Framework approach 
+without deep knowledge of database development.
+
+
+
 using either ANSI SQL syntax or the most common syntax 
 in the relational database platforms of interest:
 MySQL, MS SQL, Oracle, SQLite.
