@@ -33,9 +33,11 @@ related Microsoft software development tools.
 | IDENTITY        | IDENTITY        | AUTO_INCREMENT  | AUTOINCREMENT   | GENERATED ALWAYS AS IDENTITY |
 | CREATE DATABASE | CREATE DATABASE | CREATE DATABASE | N/A             | CREATE SCHEMA   |
 | USE             | USE             | USE             | N/A             | SET SCHEMA      |
-| DATETIME        | DATETIME        | DATETIME        | N/A             | DATE            |
+| DATETIME        | DATETIME        | DATETIME        | TEXT            | DATE            |
+| BIT             | BIT             | BOOL            | INTEGER         | NUMBER(1)       |
 | INT             | INT             | INT             | INTEGER         | NUMBER(10)      |
 | BIGINT          | BIGINT          | BIGINT          | INTEGER         | NUMBER(19)      |
+
 
 ### Cross-SQL statements and declarations supported on all platforms
 
