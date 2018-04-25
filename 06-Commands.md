@@ -133,6 +133,16 @@ Deletes a fragment of a file.
 
 ***
 
+(: **transform-sql** | target-type | folder | source-file | target-file :)
+
+Transforms the source file written in [Cross-SQL](./08-Cross-SQL) into a target file in target type SQL.
+Currently only 2 target types are supported: _mssql_ and _mysql_.
+```
+(: edit-delete | $client-folder | .angular-cli.json | "../node_modules/bootstrap/dist/css/bootstrap.min.css" :)
+```
+
+***
+
 (: **test-file-exist** | folder | file :)
 
 Tests if the file exists.
