@@ -39,9 +39,9 @@ related Microsoft software development tools.
 | BIGINT          | BIGINT          | BIGINT          | BIGINT          | NUMBER(19)      |
 | REAL            | REAL            | FLOAT           | FLOAT           | BINARY_FLOAT    |
 | FLOAT           | FLOAT           | DOUBLE          | DOUBLE          | BINARY_DOUBLE   |
-| TEXT            | TEXT            | LONGTEXT        |                 | CLOB            |
-| NTEXT           | NTEXT           | LONGTEXT        |                 | NCLOB           |
-| IMAGE           | IMAGE           | LONGBLOB        |                 | BLOB            |
+| TEXT            | TEXT            | LONGTEXT        | CLOB            | CLOB            |
+| NTEXT           | NTEXT           | LONGTEXT        | CLOB            | NCLOB           |
+| IMAGE           | IMAGE           | LONGBLOB        | BLOB            | BLOB            |
 
 ### Cross-SQL statements and declarations supported on all platforms
 
@@ -51,4 +51,4 @@ CREATE TABLE, PRIMARY KEY
 
 **Data types**
 
-VARCHAR(size)
+VARCHAR(size), NVARCHAR(size)
