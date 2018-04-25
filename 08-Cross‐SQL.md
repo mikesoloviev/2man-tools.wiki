@@ -40,6 +40,7 @@ related Microsoft software development tools.
 | REAL            | REAL            | FLOAT           | FLOAT           | BINARY_FLOAT    |
 | FLOAT           | FLOAT           | DOUBLE          | DOUBLE          | BINARY_DOUBLE   |
 | TEXT            | TEXT            | LONGTEXT        |                 | CLOB            |
+| NTEXT           | NTEXT           | LONGTEXT        |                 | NCLOB           |
 | IMAGE           | IMAGE           | LONGBLOB        |                 | BLOB            |
 
 ### Cross-SQL statements and declarations supported on all platforms
