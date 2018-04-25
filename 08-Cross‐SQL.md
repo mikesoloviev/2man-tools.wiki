@@ -14,7 +14,7 @@ without deep knowledge of database development.
 
 After analysis of ANSI SQL syntax and syntax of other relational database platforms 
 of interest -- MySQL, MS SQL, Oracle, SQLite -- we concluded that the best candidate
-for **Cross-SQL**  is a subset of MS SQL (short for Microsoft's flavor of SQL).
+for **Cross-SQL**  is a subset of MS SQL (short for Microsoft's flavor of SQL, aka Transact-SQL).
 It also has an additional benefit of using SQL editing support of Visual Studio and other
 related Microsoft software development tools.
 
