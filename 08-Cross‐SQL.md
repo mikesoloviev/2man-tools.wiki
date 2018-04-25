@@ -34,6 +34,8 @@ related Microsoft software development tools.
 | CREATE DATABASE | CREATE DATABASE | CREATE DATABASE | N/A             | CREATE SCHEMA   |
 | USE             | USE             | USE             | N/A             | SET SCHEMA      |
 | DATETIME        | DATETIME        | DATETIME        | N/A             | DATE            |
+| INT             | INT             | INT             | INTEGER         | NUMBER(10)      |
+| BIGINT          | BIGINT          | BIGINT          | INTEGER         | NUMBER(19)      |
 
 ### Cross-SQL statements and declarations supported on all platforms
 
