@@ -18,14 +18,14 @@ for **Cross-SQL**  is a subset of MS SQL (short for Microsoft's flavor of SQL).
 It also has an additional benefit of using SQL editing support of Visual Studio and other
 related Microsoft software development tools.
 
-**Current SQL platform support**
+### Current SQL platform support
 
 * MS SQL: supported as no SQL transform is needed
 * MySQL: SQL transform provided as indicated below
 * SQLite: not supported
 * Oracle: not supported
 
-**Supported and planned^ Cross-SQL transforms**
+### Supported and planned^ Cross-SQL transforms
 
 | Cross-SQL       | MS SQL          | MySQL           | SQLite^         | Oracle^         |  
 | --------------- | --------------- | --------------- | --------------- | --------------- |
@@ -34,6 +34,6 @@ related Microsoft software development tools.
 | CREATE DATABASE | CREATE DATABASE | CREATE DATABASE | N/A             | CREATE SCHEMA   |
 | USE             | USE             | USE             | N/A             | SET SCHEMA      |
 
-**Cross-SQL statements and declarations supported on all platforms**
+### Cross-SQL statements and declarations supported on all platforms
 
 CREATE TABLE, PRIMARY KEY, VARCHAR(size)
