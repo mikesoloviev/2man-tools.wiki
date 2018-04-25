@@ -25,9 +25,9 @@ related Microsoft software development tools.
 * SQLite: not supported
 * Oracle: not supported
 
-**Supported Cross-SQL transforms**
+**Supported and planned^ Cross-SQL transforms**
 
-| Cross-SQL       | MS SQL          | MySQL           | SQLite          | Oracle          |  
+| Cross-SQL       | MS SQL          | MySQL           | SQLite^         | Oracle^         |  
 | --------------- | --------------- | --------------- | --------------- | --------------- |
 | " (id quote)    | "               | `               | "               | "               |
 | IDENTITY        | IDENTITY        | AUTO_INCREMENT  | AUTOINCREMENT   | GENERATED ALWAYS AS IDENTITY |
