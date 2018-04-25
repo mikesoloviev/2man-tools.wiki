@@ -34,6 +34,6 @@ related Microsoft software development tools.
 | CREATE DATABASE | CREATE DATABASE | CREATE DATABASE | N/A             | CREATE SCHEMA   |
 | USE             | USE             | USE             | N/A             | SET SCHEMA      |
 
-**Statements and declarations supported on all platforms**
+**Cross-SQL statements and declarations supported on all platforms**
 
 CREATE TABLE, PRIMARY KEY, VARCHAR(size)
