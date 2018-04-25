@@ -39,9 +39,9 @@ related Microsoft software development tools.
 | BIGINT          | BIGINT          | BIGINT          | BIGINT          | NUMBER(19)      |
 | REAL            | REAL            | FLOAT           | FLOAT           | BINARY_FLOAT    |
 | FLOAT           | FLOAT           | DOUBLE          | DOUBLE          | BINARY_DOUBLE   |
-| TEXT            | TEXT            | LONGTEXT        | CLOB            | CLOB            |
-| NTEXT           | NTEXT           | LONGTEXT        | CLOB            | NCLOB           |
-| IMAGE           | IMAGE           | LONGBLOB        | BLOB            | BLOB            |
+| VARCHAR(MAX)    | VARCHAR(MAX)    | LONGTEXT        | CLOB            | CLOB            |
+| NVARCHAR(MAX)   | NVARCHAR(MAX)   | LONGTEXT        | CLOB            | NCLOB           |
+| VARBINARY(MAX)  | VARBINARY(MAX)  | LONGBLOB        | BLOB            | BLOB            |
 
 ### Cross-SQL statements and declarations supported on all platforms
 
