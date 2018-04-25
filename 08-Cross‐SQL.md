@@ -9,30 +9,23 @@ This enables the database programming without need to learn how to use the
 database management software. Also it simplifies complex database modifications
 and data migrations in the middle of the development process.
 
-In short -- it gives the ability to 'Database-First' Entity Framework approach 
+In short -- it gives the ability to use 'Database-First' Entity Framework approach 
 without deep knowledge of database development.
 
+After analysis of ANSI SQL syntax and syntax of other relational database platforms 
+of interest -- MySQL, MS SQL, Oracle, SQLite -- we concluded that the best candidate
+for **Cross-SQL**  is a subset of MS SQL (short for Microsoft's flavor of SQL).
+It also has an additional benefit of using SQL editing support of Visual Studio and other
+related Microsoft software development tools.
 
+**Current SQL platform support**
 
-using either ANSI SQL syntax or the most common syntax 
-in the relational database platforms of interest:
-MySQL, MS SQL, Oracle, SQLite.
+* MS SQL: supported as no SQL transform is needed
+* MySQL: SQL transform provided as indicated below
+* SQLite: not supported
+* Oracle: not supported
 
-The SQL can be written in Cross-SQL and then transformed 
-to the SQL syntax of the target database platform.
-
-We use 'Database-First' approach when interact with databases
-via Entity Framework -- combined with using the database
-shells to modify databases.
-
-That is why our main focus is the SQL statements related to creation 
-and modification of databases and tables as well as to seeding and 
-migration of data.
-
-So far it seems that the most likely candidate for Cross-SQL
-is a subset of MS SQL.
-
-**Transformation examples**
+**Supported Cross-SQL transforms**
 
 | Cross-SQL       | MS SQL          | MySQL           | SQLite          | Oracle          |  
 | --------------- | --------------- | --------------- | --------------- | --------------- |
