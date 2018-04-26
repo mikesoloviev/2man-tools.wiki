@@ -52,7 +52,22 @@ related Microsoft software development tools.
 * UNIQUE
 * FOREIGN KEY ("column") REFERENCES "table"("column")
 
-###IDENTITY specification
+**Data types**
+
+* VARCHAR(size)
+* NVARCHAR(size)
+
+### Requirements to identifiers
+
+* Must be quoted by double qoutes (")
+* Must not have spaces
+* If the target platform is MySQL then the names of databases and tables must be in lower case
+
+Note: During the Entity Framework scaffolding the underscores in names 
+are removed and the following letters capitalized. For example,
+the **user_profile** table is mapped into the **UserProfile** class.
+
+### IDENTITY specification
 
 * To work correctly in MS SQL, MySQL, and SQLite it should be like this:
   - "Id" INT PRIMARY KEY IDENTITY
@@ -85,17 +100,3 @@ CREATE TABLE "my_table" (
 );
 INSERT INTO "my_table"("Name") VALUES ('admin');
 ```
-**Data types**
-
-* VARCHAR(size)
-* NVARCHAR(size)
-
-### Requirements to identifiers
-
-* Must be quoted by double qoutes (")
-* Must not have spaces
-* If the target platform is MySQL then the names of databases and tables must be in lower case
-
-Note: During the Entity Framework scaffolding the underscores in names 
-are removed and the following letters capitalized. For example,
-the **user_profile** table is mapped into the **UserProfile** class.
