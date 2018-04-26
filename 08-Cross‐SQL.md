@@ -52,6 +52,39 @@ related Microsoft software development tools.
 * UNIQUE
 * FOREIGN KEY ("column") REFERENCES "table"("column")
 
+###IDENTITY specification
+
+* To work correctly in MS SQL, MySQL, and SQLite it should be like this:
+  - "Id" INT PRIMARY KEY IDENTITY
+* NOT NULL generated automatically in MS SQL and MySQL, and should be NULL in SQLite
+* order of keywords important for SQLite
+
+**_Transform examples_**
+
+MS SQL
+```
+CREATE TABLE "my_table" (
+	"Id" INT PRIMARY KEY IDENTITY,
+	"Name" VARCHAR(50) NULL
+);
+```
+
+MySQL
+```
+CREATE TABLE `my_table` (
+	`Id` INT PRIMARY KEY AUTO_INCREMENT,
+	`Name` VARCHAR(50) NULL
+);
+```
+
+SQLite
+```
+CREATE TABLE "my_table" (
+   "Id" INTEGER PRIMARY KEY AUTOINCREMENT,
+   "Name" TEXT NULL
+);
+INSERT INTO "my_table"("Name") VALUES ('admin');
+```
 **Data types**
 
 * VARCHAR(size)
