@@ -27,7 +27,7 @@ related Microsoft software development tools.
 
 ### Supported* and planned^ Cross-SQL transforms
 
-| Cross-SQL/MS SQL* | MySQL*          | SQLite^         | Oracle^         |  
+| Cross-SQL/MSSQL* | MySQL*          | SQLite^         | Oracle^         |  
 | ----------------- | --------------- | --------------- | --------------- |
 | " (id quote)      | `               | "               | "               |
 | IDENTITY          | AUTO_INCREMENT  | AUTOINCREMENT   | GENERATED ALWAYS AS IDENTITY |
