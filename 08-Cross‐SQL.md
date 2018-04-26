@@ -27,21 +27,21 @@ related Microsoft software development tools.
 
 ### Supported* and planned^ Cross-SQL transforms
 
-| Cross-SQL / MS&nbsp;SQL* | MySQL*          | SQLite^         | Oracle^         |  
-| ----------------- | --------------- | --------------- | --------------- |
-| " (id quote)      | `               | "               | "               |
-| IDENTITY          | AUTO_INCREMENT  | AUTOINCREMENT   | GENERATED ALWAYS AS IDENTITY |
-| CREATE&nbsp;DATABASE   | CREATE&nbsp;DATABASE | N/A             | CREATE SCHEMA   |
-| USE               | USE             | N/A             | SET SCHEMA      |
-| DATETIME          | DATETIME        | DATETIME        | TIMESTAMP(3)    |
-| BIT               | BOOL            | BOOLEAN         | NUMBER(1)       |
-| INT               | INT             | INT             | NUMBER(10)      |
-| BIGINT            | BIGINT          | BIGINT          | NUMBER(19)      |
-| REAL              | FLOAT           | FLOAT           | BINARY_FLOAT    |
-| FLOAT             | DOUBLE          | DOUBLE          | BINARY_DOUBLE   |
-| VARCHAR(MAX)      | LONGTEXT        | CLOB            | CLOB            |
-| NVARCHAR(MAX)     | LONGTEXT        | CLOB            | NCLOB           |
-| VARBINARY(MAX)    | LONGBLOB        | BLOB            | BLOB            |
+| Cross-SQL / MS&nbsp;SQL* | MySQL*               | SQLite^         | Oracle^         |  
+| ------------------------ | -------------------- | --------------- | --------------- |
+| " (id quote)             | `                    | "               | "               |
+| IDENTITY                 | AUTO_INCREMENT       | AUTOINCREMENT   | GENERATED ALWAYS AS IDENTITY |
+| CREATE&nbsp;DATABASE     | CREATE&nbsp;DATABASE | N/A             | CREATE SCHEMA   |
+| USE                      | USE                  | N/A             | SET SCHEMA      |
+| DATETIME                 | DATETIME             | DATETIME        | TIMESTAMP(3)    |
+| BIT                      | BOOL                 | BOOLEAN         | NUMBER(1)       |
+| INT                      | INT                  | INTEGER         | NUMBER(10)      |
+| BIGINT                   | BIGINT               | BIGINT          | NUMBER(19)      |
+| REAL                     | FLOAT                | FLOAT           | BINARY_FLOAT    |
+| FLOAT                    | DOUBLE               | DOUBLE          | BINARY_DOUBLE   |
+| VARCHAR(MAX)             | LONGTEXT             | CLOB            | CLOB            |
+| NVARCHAR(MAX)            | LONGTEXT             | CLOB            | NCLOB           |
+| VARBINARY(MAX)           | LONGBLOB             | BLOB            | BLOB            |
 
 ### Cross-SQL statements and declarations supported on all platforms
 
