@@ -96,6 +96,6 @@ SQLite
 ```
 CREATE TABLE "my_table" (
     "Id" INTEGER PRIMARY KEY AUTOINCREMENT,
-    "Name" TEXT NULL
+    "Name" VARCHAR(50) NULL
 );
 ```
