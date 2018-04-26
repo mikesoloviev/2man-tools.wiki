@@ -14,41 +14,55 @@ without deep knowledge of database development.
 
 After analysis of ANSI SQL syntax and syntax of other relational database platforms 
 of interest -- MySQL, MS SQL, Oracle, SQLite -- we concluded that the best candidate
-for **Cross-SQL**  is a subset of MS SQL (short for Microsoft's flavor of SQL, aka Transact-SQL).
+for **Cross-SQL**  is a subset of MS SQL (aka Microsoft's flavor of SQL or Transact-SQL).
 It also has an additional benefit of using SQL editing support of Visual Studio and other
 related Microsoft software development tools.
 
 ### Current SQL platform support
 
-* MS SQL: supported as no SQL transform is needed
-* MySQL: SQL transform provided as indicated below
-* SQLite: not supported
-* Oracle: not supported
+* MS SQL: supported -- no SQL transform is needed
+* MySQL: SQL transform supported as indicated below
+* SQLite: not supported (planned)
+* Oracle: not supported (planned)
 
 ### Supported* and planned^ Cross-SQL transforms
 
-| Cross-SQL       | MS SQL*         | MySQL*          | SQLite^         | Oracle^         |  
-| --------------- | --------------- | --------------- | --------------- | --------------- |
-| " (id quote)    | "               | `               | "               | "               |
-| IDENTITY        | IDENTITY        | AUTO_INCREMENT  | AUTOINCREMENT   | GENERATED ALWAYS AS IDENTITY |
-| CREATE DATABASE | CREATE DATABASE | CREATE DATABASE | N/A             | CREATE SCHEMA   |
-| USE             | USE             | USE             | N/A             | SET SCHEMA      |
-| DATETIME        | DATETIME        | DATETIME        | DATETIME        | TIMESTAMP(3)    |
-| BIT             | BIT             | BOOL            | BOOLEAN         | NUMBER(1)       |
-| INT             | INT             | INT             | INT             | NUMBER(10)      |
-| BIGINT          | BIGINT          | BIGINT          | BIGINT          | NUMBER(19)      |
-| REAL            | REAL            | FLOAT           | FLOAT           | BINARY_FLOAT    |
-| FLOAT           | FLOAT           | DOUBLE          | DOUBLE          | BINARY_DOUBLE   |
-| VARCHAR(MAX)    | VARCHAR(MAX)    | LONGTEXT        | CLOB            | CLOB            |
-| NVARCHAR(MAX)   | NVARCHAR(MAX)   | LONGTEXT        | CLOB            | NCLOB           |
-| VARBINARY(MAX)  | VARBINARY(MAX)  | LONGBLOB        | BLOB            | BLOB            |
+| Cross-SQL/MS SQL* | MySQL*          | SQLite^         | Oracle^         |  
+| ----------------- | --------------- | --------------- | --------------- |
+| " (id quote)      | `               | "               | "               |
+| IDENTITY          | AUTO_INCREMENT  | AUTOINCREMENT   | GENERATED ALWAYS AS IDENTITY |
+| CREATE DATABASE   | CREATE DATABASE | N/A             | CREATE SCHEMA   |
+| USE               | USE             | N/A             | SET SCHEMA      |
+| DATETIME          | DATETIME        | DATETIME        | TIMESTAMP(3)    |
+| BIT               | BOOL            | BOOLEAN         | NUMBER(1)       |
+| INT               | INT             | INT             | NUMBER(10)      |
+| BIGINT            | BIGINT          | BIGINT          | NUMBER(19)      |
+| REAL              | FLOAT           | FLOAT           | BINARY_FLOAT    |
+| FLOAT             | DOUBLE          | DOUBLE          | BINARY_DOUBLE   |
+| VARCHAR(MAX)      | LONGTEXT        | CLOB            | CLOB            |
+| NVARCHAR(MAX)     | LONGTEXT        | CLOB            | NCLOB           |
+| VARBINARY(MAX)    | LONGBLOB        | BLOB            | BLOB            |
 
 ### Cross-SQL statements and declarations supported on all platforms
 
 **Structure**
 
-CREATE TABLE, PRIMARY KEY, UNIQUE, FOREIGN KEY ("column") REFERENCES "table"("column")
+* CREATE TABLE
+* PRIMARY KEY
+* UNIQUE
+* FOREIGN KEY ("column") REFERENCES "table"("column")
 
 **Data types**
 
-VARCHAR(size), NVARCHAR(size)
+* VARCHAR(size)
+* NVARCHAR(size)
+
+### Requirements to identifiers
+
+* Must be quoted by double qoutes (")
+* Must not have spaces
+* If the target platform is MySQL then the names of databases and tables must be in lower case
+
+Note: During the Entity Framework scaffolding the underscores in names 
+are removed and the following letters capitalized. For example,
+the **user_profile** table is mapped into the **UserProfile** class.
