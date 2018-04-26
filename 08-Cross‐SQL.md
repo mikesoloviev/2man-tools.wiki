@@ -98,5 +98,4 @@ CREATE TABLE "my_table" (
     "Id" INTEGER PRIMARY KEY AUTOINCREMENT,
     "Name" TEXT NULL
 );
-INSERT INTO "my_table"("Name") VALUES ('admin');
 ```
