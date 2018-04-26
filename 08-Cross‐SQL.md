@@ -27,11 +27,11 @@ related Microsoft software development tools.
 
 ### Supported* and planned^ Cross-SQL transforms
 
-| Cross-SQL/MSSQL* | MySQL*          | SQLite^         | Oracle^         |  
+| Cross-SQL / MS&nbsp;SQL* | MySQL*          | SQLite^         | Oracle^         |  
 | ----------------- | --------------- | --------------- | --------------- |
 | " (id quote)      | `               | "               | "               |
 | IDENTITY          | AUTO_INCREMENT  | AUTOINCREMENT   | GENERATED ALWAYS AS IDENTITY |
-| CREATE&nbsp;DATABASE   | CREATE DATABASE | N/A             | CREATE SCHEMA   |
+| CREATE&nbsp;DATABASE   | CREATE&nbsp;DATABASE | N/A             | CREATE SCHEMA   |
 | USE               | USE             | N/A             | SET SCHEMA      |
 | DATETIME          | DATETIME        | DATETIME        | TIMESTAMP(3)    |
 | BIT               | BOOL            | BOOLEAN         | NUMBER(1)       |
