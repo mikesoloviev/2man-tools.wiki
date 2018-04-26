@@ -79,24 +79,24 @@ the **user_profile** table is mapped into the **UserProfile** class.
 MS SQL
 ```
 CREATE TABLE "my_table" (
-	"Id" INT PRIMARY KEY IDENTITY,
-	"Name" VARCHAR(50) NULL
+    "Id" INT PRIMARY KEY IDENTITY,
+    "Name" VARCHAR(50) NULL
 );
 ```
 
 MySQL
 ```
 CREATE TABLE `my_table` (
-	`Id` INT PRIMARY KEY AUTO_INCREMENT,
-	`Name` VARCHAR(50) NULL
+    `Id` INT PRIMARY KEY AUTO_INCREMENT,
+    `Name` VARCHAR(50) NULL
 );
 ```
 
 SQLite
 ```
 CREATE TABLE "my_table" (
-   "Id" INTEGER PRIMARY KEY AUTOINCREMENT,
-   "Name" TEXT NULL
+    "Id" INTEGER PRIMARY KEY AUTOINCREMENT,
+    "Name" TEXT NULL
 );
 INSERT INTO "my_table"("Name") VALUES ('admin');
 ```
