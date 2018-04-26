@@ -33,14 +33,14 @@ related Microsoft software development tools.
 | IDENTITY                 | AUTO_INCREMENT       | AUTOINCREMENT   | GENERATED ALWAYS AS IDENTITY |
 | CREATE&nbsp;DATABASE     | CREATE&nbsp;DATABASE | N/A             | CREATE SCHEMA   |
 | USE                      | USE                  | N/A             | SET SCHEMA      |
-| DATETIME                 | DATETIME             | DATETIME        | TIMESTAMP(3)    |
-| BIT                      | BOOL                 | BOOLEAN         | NUMBER(1)       |
+| DATETIME                 | DATETIME             | TEXT            | TIMESTAMP(3)    |
+| BIT                      | BOOL                 | INTEGER         | NUMBER(1)       |
 | INT                      | INT                  | INTEGER         | NUMBER(10)      |
 | BIGINT                   | BIGINT               | INTEGER         | NUMBER(19)      |
-| REAL                     | FLOAT                | FLOAT           | BINARY_FLOAT    |
-| FLOAT                    | DOUBLE               | DOUBLE          | BINARY_DOUBLE   |
-| VARCHAR(MAX)             | LONGTEXT             | CLOB            | CLOB            |
-| NVARCHAR(MAX)            | LONGTEXT             | CLOB            | NCLOB           |
+| REAL                     | FLOAT                | NUMERI          | BINARY_FLOAT    |
+| FLOAT                    | DOUBLE               | NUMERI          | BINARY_DOUBLE   |
+| VARCHAR(MAX)             | LONGTEXT             | TEXT            | CLOB            |
+| NVARCHAR(MAX)            | LONGTEXT             | TEXT            | NCLOB           |
 | VARBINARY(MAX)           | LONGBLOB             | BLOB            | BLOB            |
 
 ### Cross-SQL statements and declarations supported on all platforms
