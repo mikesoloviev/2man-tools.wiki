@@ -66,7 +66,7 @@ sqlite3 mydatabase.db < migrate.sql
 * Database file
   - It should be located in the project folder
   - Assuming its name is 'mydatabase.db', then the connection string must be: "datasource=mydatabase.db"
-  - This item must be added to the project config file:
+  - This must be added to the project config file:
 
 ```XML
     <ItemGroup>
@@ -74,4 +74,16 @@ sqlite3 mydatabase.db < migrate.sql
             <CopyToOutputDirectory>Always</CopyToOutputDirectory>
         </None>
     </ItemGroup>
+```
+> or
+```
+    <ItemGroup>
+        <None Remove="mydatasource.db" />
+    </ItemGroup>
+    <ItemGroup>
+        <Content Include="mydatasource.db">
+            <CopyToPublishDirectory>Always</CopyToPublishDirectory>
+        </Content>
+    </ItemGroup>
+
 ```
