@@ -76,7 +76,7 @@ the **user_profile** table is mapped into the **UserProfile** class.
 * order of keywords important for SQLite
 * INTEGER must be used for SQLite (Cross-SQL transform does take care of this)
 
-**_Transform examples_**
+**_Examples: native SQL after transform_**
 
 MS SQL
 ```SQL
