@@ -27,7 +27,7 @@ To include a predefined setting into a property add _$_ prefix (see example belo
 
 ### Settings example
 
-```C#
+```INI
 [any]
 module = basicmysql
 project-name = $PROJECT
