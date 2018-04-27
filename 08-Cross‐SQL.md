@@ -74,6 +74,7 @@ the **user_profile** table is mapped into the **UserProfile** class.
   - "Id" INT PRIMARY KEY IDENTITY
 * NOT NULL generated automatically in MS SQL and MySQL, and should be NULL in SQLite
 * order of keywords important for SQLite
+* INTEGER must be used for SQLite (Cross-SQL transform does take care of this)
 
 **_Transform examples_**
 
