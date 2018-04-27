@@ -77,10 +77,10 @@ sqlite3 mydatabase.db < migrate.sql
   - This works too
     ```XML
     <ItemGroup>
-        <None Remove="mydatasource.db" />
+        <None Remove="mydatabase.db" />
     </ItemGroup>
     <ItemGroup>
-        <Content Include="mydatasource.db">
+        <Content Include="mydatabase.db">
             <CopyToPublishDirectory>Always</CopyToPublishDirectory>
         </Content>
     </ItemGroup>
