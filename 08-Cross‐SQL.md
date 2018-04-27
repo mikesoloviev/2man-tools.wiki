@@ -22,12 +22,12 @@ related Microsoft software development tools.
 
 * MS SQL: supported -- no SQL transform is needed
 * MySQL: SQL transform supported as indicated below
-* SQLite: not supported (planned)
+* SQLite: SQL transform supported as indicated below
 * Oracle: not supported (planned)
 
 ### Supported* and planned^ Cross-SQL transforms
 
-| Cross-SQL / MS&nbsp;SQL* | MySQL*               | SQLite^         | Oracle^         |  
+| Cross-SQL / MS&nbsp;SQL* | MySQL*               | SQLite*         | Oracle^         |  
 | ------------------------ | -------------------- | --------------- | --------------- |
 | " (id quote)             | `                    | "               | "               |
 | IDENTITY                 | AUTO_INCREMENT       | AUTOINCREMENT   | GENERATED ALWAYS AS IDENTITY |
@@ -48,6 +48,7 @@ related Microsoft software development tools.
 **Structure**
 
 * CREATE TABLE
+* DROP TABLE
 * PRIMARY KEY
 * UNIQUE
 * FOREIGN KEY ("column") REFERENCES "table"("column")
@@ -59,7 +60,7 @@ related Microsoft software development tools.
 
 ### Requirements to identifiers
 
-* Must be quoted by double qoutes (")
+* Must be quoted by double quotes (")
 * Must not have spaces
 * If the target platform is MySQL then the names of databases and tables must be in lower case
 
@@ -77,7 +78,7 @@ the **user_profile** table is mapped into the **UserProfile** class.
 **_Transform examples_**
 
 MS SQL
-```
+```SQL
 CREATE TABLE "my_table" (
     "Id" INT PRIMARY KEY IDENTITY,
     "Name" VARCHAR(50) NULL
@@ -85,7 +86,7 @@ CREATE TABLE "my_table" (
 ```
 
 MySQL
-```
+```SQL
 CREATE TABLE `my_table` (
     `Id` INT PRIMARY KEY AUTO_INCREMENT,
     `Name` VARCHAR(50) NULL
@@ -93,7 +94,7 @@ CREATE TABLE `my_table` (
 ```
 
 SQLite
-```
+```SQL
 CREATE TABLE "my_table" (
     "Id" INTEGER PRIMARY KEY AUTOINCREMENT,
     "Name" VARCHAR(50) NULL
