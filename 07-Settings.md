@@ -46,3 +46,7 @@ password-dev = mapleace
 [windows]
 mysqlsh = C:/Program Files/MySQL/MySQL Shell 1.0/bin/mysqlsh
 ```
+
+### Comments
+
+The lines started with `;` or `#` are treated as comments.
