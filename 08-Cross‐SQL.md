@@ -101,3 +101,8 @@ CREATE TABLE "my_table" (
     "Name" VARCHAR(50) NULL
 );
 ```
+
+### Customization
+
+The transformation tables are defined in `cross-sql.ini` file.
+You can modify this file to change or create transforms.
