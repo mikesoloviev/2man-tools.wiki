@@ -74,8 +74,8 @@ sqlite3 mydatabase.db < migrate.sql
         </None>
     </ItemGroup>
     ```
-- This works too
-```XML
+  - This works too
+    ```XML
     <ItemGroup>
         <None Remove="mydatasource.db" />
     </ItemGroup>
@@ -85,4 +85,4 @@ sqlite3 mydatabase.db < migrate.sql
         </Content>
     </ItemGroup>
 
-```
+    ```
