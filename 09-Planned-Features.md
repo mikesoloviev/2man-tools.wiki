@@ -71,3 +71,12 @@ It should be located in the project folder.
 
 Assuming its name is 'mydatabase.db', 
 then the connection string must be: "datasource=mydatabase.db".
+
+This item must be added to the project config file:
+```XML
+<ItemGroup>
+    <None Update="mydatabase.db">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+</ItemGroup>
+```
