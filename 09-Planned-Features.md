@@ -69,9 +69,9 @@ sqlite3 mydatabase.db < migrate.sql
   - This item must be added to the project config file:
 
 ```XML
-<ItemGroup>
-    <None Update="mydatabase.db">
-        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
-</ItemGroup>
+    <ItemGroup>
+        <None Update="mydatabase.db">
+            <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </None>
+    </ItemGroup>
 ```
