@@ -7,22 +7,34 @@ file in the application directory
 The settings form the execution [context](./05-Smilup#context) 
 for a _Smilup_ template.
 
-### Predefined Settings
+### OS selector
+
+The settings can be separated into several groups by putting the group name in square brackets.
+The settings within the group apply only if the OS, where the **2MAN Tools** runs,
+is selected by the group -- unless the group is `[any]`.
+
+The following groups are supported:
+```
+[any], [windows], [macos], [unix]
+```
+
+### Predefined settings
 
 **HOME**: The project folder.
 
-**NAME**: The project name -- currently the last part of the project folder path.
+**PROJECT**: The project name -- currently the last part of the project folder path.
 
-**BASE**: The database name -- currently the project name in lower case.
+**DATABASE**: The database name -- currently the project name in lower case.
 
-To include a predefined setting into a property prefix it with $ (see example below).
+To include a predefined setting into a property add $ prefix (see example below).
 
-### Settings Example
+### Settings example
 
 ```
+[any]
 module = basicmysql
-project-name = $NAME
-database-name = $BASE
+project-name = $PROJECT
+database-name = $DATABASE
 
 project-folder = $HOME
 client-folder = $HOME/ClientApp
@@ -34,5 +46,6 @@ port-dev = 3306
 user-dev = root
 password-dev = mapleace
 
+[windows]
 mysqlsh = C:/Program Files/MySQL/MySQL Shell 1.0/bin/mysqlsh
 ```
