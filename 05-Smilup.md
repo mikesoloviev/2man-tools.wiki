@@ -6,7 +6,7 @@ of source files in HTML, CSS, C#, TypeScript, and SQL.
 
 ### Example of a _Smilup_ element
 
-```LISP
+```
 (: edit-append | folder | file :)
 text
 (:)
