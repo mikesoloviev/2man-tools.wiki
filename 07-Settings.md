@@ -23,7 +23,7 @@ The following groups are supported: `[any], [windows], [macos], [unix]`
 
 **DATABASE**: The database name -- currently the project name in lower case.
 
-To include a predefined setting into a property add $ prefix (see example below).
+To include a predefined setting into a property add _$_ prefix (see example below).
 
 ### Settings example
 
