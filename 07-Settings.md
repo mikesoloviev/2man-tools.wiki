@@ -13,10 +13,7 @@ The settings can be separated into several groups by putting the group name in s
 The settings within the group apply only if the OS, where the **2MAN Tools** runs,
 is selected by the group -- unless the group is `[any]`.
 
-The following groups are supported:
-```
-[any], [windows], [macos], [unix]
-```
+The following groups are supported: `[any], [windows], [macos], [unix]`
 
 ### Predefined settings
 
