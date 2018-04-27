@@ -75,8 +75,8 @@ sqlite3 mydatabase.db < migrate.sql
         </None>
     </ItemGroup>
 ```
-> or
-```
+>   or
+```XML
     <ItemGroup>
         <None Remove="mydatasource.db" />
     </ItemGroup>
