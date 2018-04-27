@@ -40,10 +40,8 @@ See:
 Purpose: SQLite support.
 
 * Download SQLite and SQLite shell (sqlite3)
-
-Go to [SQLite download page](https://www.sqlite.org/download.html) and download relevant ZIP files.
-
-On Windows unzip them into: C:/Program Files/sqlite
+  - Go to [SQLite download page](https://www.sqlite.org/download.html) and download relevant ZIP files.
+  - On Windows unzip them into: `C:/Program Files/sqlite`
 
 * Install and reference SQLite EF
 
@@ -66,13 +64,10 @@ sqlite3 mydatabase.db < migrate.sql
 ```
 
 * Database file
+  - It should be located in the project folder
+  - Assuming its name is 'mydatabase.db', then the connection string must be: "datasource=mydatabase.db"
+  - This item must be added to the project config file:
 
-It should be located in the project folder.
-
-Assuming its name is 'mydatabase.db', 
-then the connection string must be: "datasource=mydatabase.db".
-
-This item must be added to the project config file:
 ```XML
 <ItemGroup>
     <None Update="mydatabase.db">
