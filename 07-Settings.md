@@ -20,10 +20,10 @@ The following groups are supported: `[any], [windows], [macos], [unix]`
 **$HOME**: The project folder path.
 
 **$$LAST()**: The LAST function takes the last part of the path, 
-e.g. the project name can be defined as the last part of the project folder path.
+(e.g. the project name can be defined as the last part of the project folder path).
 
 **$$LOWER()**: The LOWER function converts the parameter into lower case,
-e.g. the database name can be defined as the lower case conversion of the project name.
+(e.g. the database name can be defined as the lower case conversion of the project name).
 
 ### Settings example
 
