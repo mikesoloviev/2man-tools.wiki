@@ -15,28 +15,29 @@ is selected by the group -- unless the group is `[any]`.
 
 The following groups are supported: `[any], [windows], [macos], [unix]`
 
-### Predefined settings
+### Predefined settings and functions
 
-**HOME**: The project folder.
+**$HOME**: The project folder path.
 
-**PROJECT**: The project name -- currently the last part of the project folder path.
+**$$LAST()**: The LAST function takes the last part of the path, 
+e.g. the project name can be defined as the last part of the project folder path.
 
-**DATABASE**: The database name -- currently the project name in lower case.
-
-To include a predefined setting into a property add _$_ prefix (see example below).
+**$$LOWER()**: The LOWER function converts the parameter into lower case,
+e.g. the database name can be defined as the lower case conversion of the project name.
 
 ### Settings example
 
 ```INI
 [any]
 module = basicmysql
-project-name = $PROJECT
-database-name = $DATABASE
 
 project-folder = $HOME
 client-folder = $HOME/ClientApp
 source-folder = $HOME/ClientApp/src
 app-folder = $HOME/ClientApp/src/app
+
+project-name = $$LAST($project-folder)
+database-name = $$LOWER($project-name)
 
 server-dev = localhost
 port-dev = 3306
