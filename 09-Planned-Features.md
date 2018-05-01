@@ -1,6 +1,6 @@
 # Planned Features
 
-> Note: this is a work in progress and the descriptions below are incomplete.
+Note: this is a work in progress and the descriptions below are incomplete.
 
 ***
 
