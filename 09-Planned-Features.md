@@ -1,10 +1,9 @@
 # Planned Features
 
-Note: this is a work in progress and the descriptions below are incomplete.
+> Note: this is a work in progress and the descriptions below are incomplete.
 
-***
-
-### Module _basicmssql_
+Module _basicmssql_
+-------------------
 
 Purpose: MS SQL support.
 
