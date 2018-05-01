@@ -34,7 +34,8 @@ See:
 
 ***
 
-### Module _basicsqlite_
+Module _basicsqlite_
+--------------------
 
 Purpose: SQLite support.
 
