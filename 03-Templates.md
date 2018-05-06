@@ -25,7 +25,7 @@ Runs the SQL migration script on the development database and maps the database 
 
 **[welcome](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/basicmysql/welcome.txt)**
 
-Creates an example of minimalistic web app: the home page, the web site navigation component, and few other elements to simplify the client-server interaction.
+Creates an example of minimalist web app: the home page, the web site navigation component, and few other elements to simplify the client-server interaction.
 
 **[deploy](https://github.com/mikesoloviev/2man-tools/blob/master/2mantools/2mantools/basicmysql/deploy.txt)**
 
