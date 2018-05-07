@@ -10,9 +10,6 @@
 
 #### B. By _InterShell_
 
-* Install [InterShell](https://github.com/mikesoloviev/intershell/wiki)
-* In the _Groups_ tab select _2mantools_ and click _Select_
-* In the _Settings_ tab enter the correct paths to _2mantools.exe_ and your _project folder_
 * In the _Commands_ tab select the template and click _Execute_
 
 #### C. By itself
