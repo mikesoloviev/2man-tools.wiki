@@ -4,7 +4,7 @@
 
 * Download and build the [2mantools](https://github.com/mikesoloviev/2man-tools) console application
 
-#### A. Setup steps to run _2mantools_ by _Visual Studio_
+#### A. Steps to run _2mantools_ by _Visual Studio_
 
 * Ensure that the paths to the needed database shells are up to date by checking [settings](./07-Settings)
 * Add **2mantools** to the _Tools_ menu of _Visual Studio_
@@ -20,7 +20,7 @@
 
 Note: `template` is the name of any available template.
 
-#### B. Setup steps to run _2mantools_ by _InterShell_
+#### B. Steps to run _2mantools_ by _InterShell_
 
 * Install [InterShell](https://github.com/mikesoloviev/intershell/wiki)
 * In the _Groups_ tab select _2mantools_ and click _Select_
