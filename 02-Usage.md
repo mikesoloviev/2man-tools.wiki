@@ -21,7 +21,7 @@
 * With arguments: 
   * `-a` the template
   * `-p` the path to your project folder 
-     (not needed if you run _2mantools_ from you project folder)
+       (not needed if you run _2mantools_ from you project folder)
 
 Example:
 
