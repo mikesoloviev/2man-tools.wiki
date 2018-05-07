@@ -18,7 +18,7 @@
   * Check _Use Output window_
   * Click _Apply_ and _OK_
 
-Note: `template` is the name of any available template.
+Note: `template` is the name of any available you want to use.
 
 #### B. Steps to run _2mantools_ by _InterShell_
 
