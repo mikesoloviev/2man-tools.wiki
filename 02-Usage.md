@@ -17,9 +17,13 @@
 
 #### C. By itself
 
-* Run _2mantools_ as a command line with arguments indicating: `-a` the template,
-and `-p` the path to your project folder (the latter is not needed if you run
-_2mantools_ from you project folder) -- for example:
+* Run _2mantools_ as a command line 
+* With arguments: 
+  * `-a` the template
+  * `-p` the path to your project folder 
+     (not needed if you run _2mantools_ from you project folder)
+
+Example:
 
 ```
 C:\Apps\2mantools\2mantools.exe -a upgrade -p C:\Users\Public\Projects\MyWebApp
